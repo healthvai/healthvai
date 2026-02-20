@@ -1,6 +1,6 @@
-# Dr. Amit Misra, MD 👋
+# Amit Misra, MD 👋
 
-**Board-certified Internist · Healthcare AI Consultant · Founder @ [HealthV.ai](https://healthv.ai)**
+**Board-Certified  · Healthcare AI Consultant · Founder @ [HealthV.ai](https://healthv.ai)**
 
 > Helping medical practices actually *implement* AI — not just talk about it.
 
