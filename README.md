@@ -41,4 +41,4 @@ I'm a physician with 10+ years of clinical experience who also builds. Most heal
 🌐 [healthv.ai](https://healthv.ai)
 💼 [LinkedIn](https://linkedin.com/in/amisramd)
 
-*Currently accepting consulting engagements and open to CTO/VP roles at healthcare AI companies.*
+*Currently accepting consulting engagements*
